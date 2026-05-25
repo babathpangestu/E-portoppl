@@ -1,0 +1,42 @@
+<nav id="floating-nav">
+    <div class="nav-inner">
+        <!-- Logo -->
+        <a href="index.html" class="flex-shrink-0 flex items-center gap-2.5 font-bold text-xl text-primary">
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgn1LkAfwgvtM8mytTyzerhmlsk-1a3ht9HX3onfZlIimD0lDrM7nWKR2inzTODm4KS1IJCGRw4sJa5IwWSxdHibCpvNPThdkckzapepyA6LmkxknE3cuNQVbfNCnAqD1pKzEZVXVpLhyl-1_YRC4utvxNYEUHFDYxp8Ntw5Mkd5nlxo8NpgGVNpv2xB0M5/s768/logo%20um.png"
+                 alt="Logo UM" class="h-9 w-auto object-contain mix-blend-multiply">
+            <span>Portofolio</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center gap-1">
+            <a href="index.html"    class="nav-link" data-nav="index">Beranda</a>
+            <a href="profil.html"   class="nav-link" data-nav="profil">Profil</a>
+            <a href="artefak.html"  class="nav-link" data-nav="artefak">Artefak</a>
+            <a href="refleksi.html" class="nav-link" data-nav="refleksi">Refleksi</a>
+            <a href="#kontak"       class="nav-link">Kontak</a>
+            <button id="theme-toggle" class="ml-2 p-2 rounded-full bg-violet-100 dark:bg-violet-900/40 hover:bg-violet-200 dark:hover:bg-violet-800/60 transition">
+                <i id="theme-icon" class="fas fa-moon text-violet-600 dark:text-violet-300 text-sm"></i>
+            </button>
+        </div>
+
+        <!-- Mobile -->
+        <div class="md:hidden flex items-center gap-3">
+            <button id="theme-toggle-mobile" class="p-2 rounded-full bg-violet-100 dark:bg-violet-900/40">
+                <i id="theme-icon-mobile" class="fas fa-moon text-violet-600 dark:text-violet-300 text-sm"></i>
+            </button>
+            <button id="mobile-menu-btn" class="text-xl text-stone-600 dark:text-stone-300">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Mobile Dropdown -->
+<div id="mobile-menu-floating">
+    <div class="flex flex-col gap-2 font-medium">
+        <a href="index.html"    class="nav-link" data-nav="index">Beranda</a>
+        <a href="profil.html"   class="nav-link" data-nav="profil">Profil</a>
+        <a href="artefak.html"  class="nav-link" data-nav="artefak">Artefak</a>
+        <a href="refleksi.html" class="nav-link" data-nav="refleksi">Refleksi</a>
+    </div>
+</div>
